@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Available Jobs - JobConnect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>JobConnect</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="employer-dashboard.html">Post Jobs</a>
+            <a href="login.html">Login</a>
+        </nav>
+    </header>
+
+    <section class="login-container">
+        <h2>Available Jobs</h2>
+
+<input type="text" id="jobSearch"
+       placeholder="Search by job title or company">
+
+<input type="text" id="locationSearch"
+       placeholder="Search by location">
+
+<button onclick="filterJobs()">Search Jobs</button>
+        <div id="jobListings">
+            <p>Loading jobs...</p>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
